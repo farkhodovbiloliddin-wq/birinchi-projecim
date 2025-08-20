@@ -1,0 +1,36 @@
+.m{
+    text-align: center;
+}
+.b{
+   border: 1px  solid  black;
+   padding: 10px;
+}
+
+.box{
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    color: black;
+    border: 1px solid black;
+    margin-top: 20px;
+  
+}
+.boxses{
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    color: black;
+    border: 1px solid black;
+    margin: 20px;
+}
+.boxsec{
+    width: 200px;
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    color: black;
+    border: 1px solid black;
+    margin-top: 20px;
+}
